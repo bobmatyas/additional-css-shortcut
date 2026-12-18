@@ -3,8 +3,8 @@
  * Plugin Name:       Additional CSS Shortcut
  * Plugin URI:        https://github.com/bobmatyas/additional-css-shortcut
  * Description:       Adds a quick-access link to the Additional CSS panel in the Site Editor for block themes.
- * Version:           1.0.3
- * Requires at least: 6.9
+ * Version:           1.0.4
+ * Requires at least: 7.1
  * Requires PHP:      8.3
  * Author:            Bob Matyas
  * Author URI:        https://bobmatyas.com
